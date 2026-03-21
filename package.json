@@ -1,0 +1,7 @@
+{
+	"dependencies": {
+		"pandas": "^0.0.3",
+		"numpy": "^0.0.1",
+		"scikit-learn": "^0.1.0"
+	}
+}
